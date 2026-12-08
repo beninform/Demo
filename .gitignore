@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node (legacy server, see legacy-node/)
+node_modules/
+
+# Experiment output. Only the README is tracked.
+data/*
+!data/README.md
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

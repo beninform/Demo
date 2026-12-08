@@ -1,7 +1,7 @@
 {
     "name": "psy1903",
     "scripts": {
-        "start": "nodemon --watch server.js --verbose server.js"
+        "start": "nodemon --watch legacy-node/server.js --verbose legacy-node/server.js"
     },
     "dependencies": {
         "@jspsych/extension-pipe": "^0.2.0",
